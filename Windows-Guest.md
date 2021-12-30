@@ -1,4 +1,4 @@
-## Windows Guest on Docker
+## Windows Guest on Docker (Linux Host)
 
 1. Download and create a combined ISO
     * Windows 10 Image: https://www.microsoft.com/ko-kr/software-download/windows10
