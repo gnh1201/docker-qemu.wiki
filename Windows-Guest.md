@@ -1,6 +1,6 @@
 ## Windows Guest on Docker
 
-1. Download and create the combined ISO
+1. Download and create a combined ISO
     * Windows 10 Image: https://www.microsoft.com/ko-kr/software-download/windows10
     * VirtIO Driver: https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/
     * ImgBurn: https://www.imgburn.com/
