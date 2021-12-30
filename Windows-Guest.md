@@ -1,7 +1,7 @@
 ## Windows Guest on Docker (Linux Host)
 
 1. Download and create a combined ISO
-    * Windows 10 Image: https://www.microsoft.com/ko-kr/software-download/windows10
+    * Windows 10 Image: https://www.microsoft.com/ko-kr/software-download/windows10 (If you change the user agent to iPhone, you can download the ISO file.)
     * VirtIO Driver: https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/
     * ImgBurn: https://www.imgburn.com/
 
