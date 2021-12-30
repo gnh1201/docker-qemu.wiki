@@ -60,3 +60,5 @@
    Access the container with a client capable of accessing the VNC protocol.
 
 All done.
+
+If you have any questions, please email me: support (at) exts.kr
