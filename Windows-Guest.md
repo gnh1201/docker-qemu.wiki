@@ -35,7 +35,7 @@
         gnh1201/qemu:6.1
     ```
 
-    `/home/john/win10-virtio.qcow2` and `/cdimages/win10_x64_virtio.iso` have to replace your own path.
+    The example(`/home/john/win10-virtio.qcow2` and `/cdimages/win10_x64_virtio.iso`) have to replace with your own path.
 
     If you want to allow RDP external access, please add 'EXPOSE 3389' to the file `6.1/Dockerfile` (Must be rebuilt image)
 
