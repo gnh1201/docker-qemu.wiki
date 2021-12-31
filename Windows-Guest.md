@@ -7,6 +7,8 @@
 
     Extract the two ISO files and combine them into one ISO file. (e.g. `win10_x64_virtio.iso`)
 
+    And then, load the driver(scsi and network) when installing Windows 10
+
 2. Build the Docker image
 
     ```bash
