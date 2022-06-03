@@ -3,7 +3,7 @@
 1. Download and create a combined ISO
     * Windows 10 Image: https://www.microsoft.com/ko-kr/software-download/windows10 (If you change the user agent to iPhone, you can download the ISO file.)
     * VirtIO Driver: https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/
-    * ImgBurn: https://www.imgburn.com/
+    * ImgBurn: https://www.imgburn.com/ (Please make the checkbox `Bootable Disc -> Make Image Bootable` and set the boot image to `etfsboot.com`)
 
     Extract the two ISO files and combine them into one ISO file. (e.g. `win10_x64_virtio.iso`)
 
