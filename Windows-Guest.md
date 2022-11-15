@@ -18,6 +18,12 @@
     # docker build -t gnh1201/qemu:6.1 .
     ```
 
+    or use [Docker Hub](https://hub.docker.com/repository/docker/gnh1201/qemu)
+
+    ```bash
+    # docker pull gnh1201/qemu:6.1
+    ```
+
 3. Write the bash file (e.g. `win10-virtio.sh`)
 
     ```bash
