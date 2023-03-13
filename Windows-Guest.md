@@ -9,7 +9,7 @@
 
     Extract the two ISO files and combine them into one ISO file. (e.g. `win10_x64_virtio.iso`)
 
-    And then, load the drivers - `vioscsi\amd64`(SCSI) and `NetKVM\amd64`(Network) - when installing Windows 10
+    And then, load the drivers - `vioscsi\w10\amd64`(SCSI) and `NetKVM\w10\amd64`(Network) - when installing Windows 10
 
 2. Build the Docker image
 
