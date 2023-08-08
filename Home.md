@@ -5,6 +5,6 @@ This repository will be long-term maintained on [QEMU 6.1.0 (Released on 24 AUG 
 
 ## Report abuse
 - abuse@catswords.net
-- https://catswords.social/@catswords_oss (Mastodon)
+- ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
 
 Thank you.
