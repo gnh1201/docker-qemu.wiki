@@ -20,7 +20,7 @@
     # docker build -t gnh1201/qemu:6.1 .
     ```
 
-    or use [Docker Hub](https://hub.docker.com/repository/docker/gnh1201/qemu)
+    or use [Docker Hub](https://hub.docker.com/r/gnh1201/qemu)
 
     ```bash
     # docker pull gnh1201/qemu:6.1
