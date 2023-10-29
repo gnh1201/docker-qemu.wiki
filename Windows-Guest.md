@@ -73,4 +73,4 @@
 
 All done.
 
-If you have any questions, please email me: abuse(at)catswords(.)net
+If you have any questions, please send an email to me: abuse@catswords.net
