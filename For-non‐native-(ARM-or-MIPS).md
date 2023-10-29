@@ -77,3 +77,5 @@ When using the non-native (e.g. ARM, MIPS) platform, it was confirmed that the s
 
   * [Manually generate password for /etc/shadow](https://unix.stackexchange.com/questions/81240/manually-generate-password-for-etc-shadow)
   * [How to mount qcow2 disk image on Linux](https://www.xmodulo.com/mount-qcow2-disk-image-linux.html)
+
+If you have any questions, please send an email to me: [abuse@catswords.net](mailto:abuse@catswords.net)
