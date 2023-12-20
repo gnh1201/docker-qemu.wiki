@@ -73,4 +73,7 @@
 
 All done.
 
-If you have any questions, please send an email to me: abuse@catswords.net
+If you have any questions, contact me.
+
+* ActivityPub [@gnh1201@catswords.social](https://catswords.social/@gnh1201)
+* Email abuse@catswords.net
