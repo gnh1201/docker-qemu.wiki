@@ -75,6 +75,7 @@ All done.
 
 If you have any questions, contact me.
 
-* ActivityPub [@gnh1201@catswords.social](https://catswords.social/@gnh1201)
-* Email abuse@catswords.net
-* [Join Catswords on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
+- abuse@catswords.net
+- ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
+- [Join Catswords OSS on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
+- [Join Catswords OSS #docker-qemu on Discord](https://discord.gg/zPfx2VrcRs)
